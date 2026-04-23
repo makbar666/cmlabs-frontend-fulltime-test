@@ -35,3 +35,8 @@ npm run dev
 npm run build
 npm run preview
 ```
+
+## Live Demo
+
+Access the app here:
+`https://meal-app-vue-by-akbar.netlify.app/ingredients`
