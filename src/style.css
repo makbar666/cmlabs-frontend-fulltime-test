@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  --bg-soft: #fff6eb;
+  --bg-strong: #ffe2bf;
+  --text-main: #212121;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'Sora', sans-serif;
+  color: var(--text-main);
+  background:
+    radial-gradient(circle at 15% 15%, #ffd8a8 0%, transparent 34%),
+    radial-gradient(circle at 86% 14%, #ffe6cb 0%, transparent 30%),
+    linear-gradient(180deg, var(--bg-soft) 0%, var(--bg-strong) 100%);
+}
+
+#app {
+  min-height: 100vh;
+}
+
+html.dark body {
+  color: #e5e7eb;
+  background:
+    radial-gradient(circle at 15% 15%, #4b2b12 0%, transparent 34%),
+    radial-gradient(circle at 86% 14%, #3b2b1f 0%, transparent 30%),
+    linear-gradient(180deg, #121212 0%, #1f1f1f 100%);
+}
+
+html.dark .app-header {
+  background-color: rgba(22, 22, 22, 0.9);
+  border-color: #3f3f46;
+}
+
+html.dark .app-search-panel {
+  background-color: #18181b;
+  border-color: #3f3f46;
+}
+
+html.dark .app-search-input {
+  background-color: #111827;
+  border-color: #374151;
+  color: #e5e7eb;
+}
+
+html.dark .app-search-input::placeholder {
+  color: #9ca3af;
+}
+
+/* Global dark-mode harmonization for Tailwind utility classes used in cards/sections */
+html.dark .bg-white,
+html.dark .bg-white\/80,
+html.dark .bg-white\/85,
+html.dark .bg-white\/90,
+html.dark .bg-white\/95 {
+  background-color: #18181b;
+}
+
+html.dark .bg-amber-50,
+html.dark .bg-amber-50\/40,
+html.dark .bg-amber-100,
+html.dark .bg-orange-100,
+html.dark .bg-red-50,
+html.dark .bg-emerald-50 {
+  background-color: #1f1f24;
+}
+
+html.dark .border-amber-50,
+html.dark .border-amber-100,
+html.dark .border-amber-200,
+html.dark .border-orange-100,
+html.dark .border-neutral-200,
+html.dark .border-neutral-300 {
+  border-color: #3f3f46;
+}
+
+html.dark .text-neutral-900,
+html.dark .text-neutral-800 {
+  color: #f3f4f6;
+}
+
+html.dark .text-neutral-700,
+html.dark .text-neutral-600,
+html.dark .text-neutral-500 {
+  color: #cbd5e1;
+}
+
+html.dark .text-amber-800,
+html.dark .text-orange-800 {
+  color: #fcd34d;
+}
+
+html.dark .text-amber-600 {
+  color: #f59e0b;
+}
+
+html.dark .hover\:bg-amber-50:hover,
+html.dark .hover\:bg-neutral-50:hover,
+html.dark .hover\:bg-red-100:hover {
+  background-color: #27272a;
+}
+
+html.dark .hover\:text-amber-700:hover,
+html.dark .hover\:text-amber-600:hover {
+  color: #fbbf24;
+}
+
+html.dark .shadow-sm,
+html.dark .shadow-md,
+html.dark .shadow-lg,
+html.dark .shadow-xl,
+html.dark .shadow-2xl {
+  box-shadow:
+    0 12px 28px rgba(0, 0, 0, 0.45),
+    0 2px 6px rgba(0, 0, 0, 0.35);
+}
+
+html.dark input,
+html.dark button {
+  color: #e5e7eb;
+}
